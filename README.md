@@ -1,4 +1,3 @@
-
 ```markdown
 <!--
   Tm90IGFsbCB0cmVhc3VyZSBpcyBzaWx2ZXIgYW5kIGNvZGUuIElmIHlvdSBjYW4gcmVhZCB0aGlzLCB5b3UgYWxyZWFkeSBoYXZlIHRoZSBleWVzIG9mIGEgaHVudGVyLiAtIEMzYmVydXM=
@@ -6,7 +5,7 @@
 
 <div align="center">
 
-<img src="./banner.svg" alt="Cyber Warden Banner" width="100%" />
+<img src="https://raw.githubusercontent.com/mohammedabuhijleh214-lab/mohammedabuhijleh214-lab/main/banner.svg" alt="Cyber Warden Banner" width="100%" />
 
 <br><br>
 
@@ -23,13 +22,13 @@
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
-│  SYSTEM IDENTIFICATION                                                 │
+│  SYSTEM IDENTIFICATION                                               │
 ├──────────────────────────────────────────────────────────────────────┤
-│  NAME       : Mohammed Abu Hijleh                                      │
-│  ALIAS      : Cyber Warden                                             │
-│  ROLE       : Penetration Tester                                       │
-│  UNIT       : C3berus (SecEnt)                                         │
-│  DIRECTIVE  : Find the flaw before it finds you.                       │
+│  NAME       : Mohammed Abu Hijleh                                    │
+│  ALIAS      : Cyber Warden                                           │
+│  ROLE       : Penetration Tester                                     │
+│  UNIT       : C3berus (SecEnt)                                       │
+│  DIRECTIVE  : Find the flaw before it finds you.                     │
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -60,90 +59,24 @@ root@c3berus:~# ./recon_pipeline.sh --target=web-app --mode=stealth
 root@c3berus:~# _
 
 ```
-## ~/arsenal Tools & Stack
-<div align="center">
-**Offensive Security / Recon**
-**Languages / Automation**
-**Systems / Environment**
-</div>
 ## ~/projects Featured Operations
 <div align="center">
-<table>
-<tr>
-<td width="50%">
-### 🛡️ Codename: [PROJECT_NAME]
-```
-[+] Type   : Web App Pentest Tool
-[+] Stack  : Python / Requests / asyncio
-[+] Status : Active Development
-
-```
-> REPO  |  > LIVE_DEMO
-</td>
-<td width="50%">
-### 🛡️ Codename: [PROJECT_NAME]
-```
-[+] Type   : Recon Automation Framework
-[+] Stack  : Bash / Python / API Hooks
-[+] Status : Active Development
-
-```
-> REPO  |  > LIVE_DEMO
-</td>
-</tr>
-<tr>
-<td width="50%">
-### 🛡️ Codename: [PROJECT_NAME]
-```
-[+] Type   : CTF Writeup Archive
-[+] Stack  : Markdown / Exploit Scripts
-[+] Status : Ongoing
-
-```
-> REPO  |  > LIVE_DEMO
-</td>
-<td width="50%">
-### 🛡️ Codename: [PROJECT_NAME]
-```
-[+] Type   : Vulnerability Scanner
-[+] Stack  : Python / Nmap Wrapper
-[+] Status : Planning Phase
-
-```
-> REPO  |  > LIVE_DEMO
-</td>
-</tr>
-</table>
+| Project | Type | Status |
+|---|---|---|
+| **[PROJECT_NAME]** | Web App Pentest Tool | Active |
+| **[PROJECT_NAME]** | Recon Framework | Active |
+| **[PROJECT_NAME]** | CTF Writeups | Ongoing |
+| **[PROJECT_NAME]** | Vulnerability Scanner | Planning |
 </div>
 ## ~/telemetry System Analytics
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=mohammedabuhijleh214-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=FF00E5&text_color=c9d1d9" alt="GitHub Stats" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammedabuhijleh214-lab&theme=tokyonight&hide_border=true&background=0d1117&ring=39FF14&fire=FF00E5&currStreakLabel=39FF14" alt="Streak Stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedabuhijleh214-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" alt="Top Languages" width="49%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedabuhijleh214-lab&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=39FF14&line=00FFF2&point=c9d1d9" alt="Contribution Graph" width="98%" />
-<img src="https://github-profile-trophy.vercel.app/?username=mohammedabuhijleh214-lab&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="GitHub Trophies" />
 </div>
 ## ~/contact Secure Channel
 <div align="center">
-<a href="https://discord.com/users/abuhijleh0887">
-<img src="https://img.shields.io/badge/Discord-abuhijleh0887-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-</a>
-<a href="رابط_اللينكد_إن_الخاص_بك">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:mohammedabuhijleh214@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-00FFF2?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
-</a>
-<a href="https://github.com/mohammedabuhijleh214-lab">
-<img src="https://img.shields.io/badge/GitHub-mohammedabuhijleh214--lab-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-</div>
-<div align="center">
-```
-root@c3berus:~# echo "Connection terminated. Session logged."
-[STATUS] End of transmission — stay sharp, stay ethical.
-
-```
-<sub>⚡ Scope-respecting. Curiosity-driven. Always with permission. ⚡</sub>
+<a href="https://discord.com/users/abuhijleh0887"><img src="https://img.shields.io/badge/Discord-abuhijleh0887-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="رابط_اللينكد_إن"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:mohammedabuhijleh214@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-00FFF2?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
 </div>
 ```
